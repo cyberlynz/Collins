@@ -33,23 +33,6 @@ I am building practical cybersecurity experience through structured training, ha
 
 ---
 
-## 🎯 Recruiter Snapshot
-
-| Area | Evidence |
-|---|---|
-| SOC / SIEM | [Log Analysis with SIEM](./SOC%20%26%20Blue%20Team/log-analysis-with-siem/) |
-| Red Team | [Red Team](./Red%20Team/) |
-| Networking | [Networking](./Networking/) |
-| Network Security | Nmap reconnaissance and Wireshark traffic analysis |
-| Vulnerability Assessment | [Apex Healthcare assessment](./Projects/apex-healthcare/) |
-| Web Security | Burp Suite, Gobuster and SQLMap lab practice |
-| OSINT | [WhatsMyName project](https://github.com/Collinsokiks/WhatsMyName) |
-| Pentesting | Authorised practical lab and CTF work |
-| Risk Assessment | [Apex Healthcare assessment](./Projects/apex-healthcare/) |
-| Scripting | [Security Scripts](./Scripts/) |
-
----
-
 ## 🧭 Portfolio Map
 
 | Area | What I Practice | Evidence |
