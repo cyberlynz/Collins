@@ -2,7 +2,7 @@
 
 > **Practical cybersecurity work, documented with evidence.**
 
-Welcome to my cybersecurity portfolio. This repository documents my progression into hands-on security operations, vulnerability assessment, network analysis, web security, penetration testing, and defensive security.
+Welcome to my cybersecurity portfolio. This repository documents my progression into hands-on security operations, red team practices, networking, vulnerability assessment, network analysis, web security, penetration testing, and defensive security.
 
 The goal is simple: **show the work, not just the skill list.**
 
@@ -22,8 +22,10 @@ I am building practical cybersecurity experience through structured training, ha
 
 - Security Operations (SOC)
 - Log Analysis & SIEM
+- Red Team / Offensive Security
+- Networking & Network Security
 - Vulnerability Assessment
-- Network Security & Traffic Analysis
+- Network Traffic Analysis
 - Web Application Security
 - Penetration Testing Fundamentals
 - OSINT
@@ -36,6 +38,8 @@ I am building practical cybersecurity experience through structured training, ha
 | Area | Evidence |
 |---|---|
 | SOC / SIEM | [Log Analysis with SIEM](./SOC%20%26%20Blue%20Team/log-analysis-with-siem/) |
+| Red Team | [Red Team](./Red%20Team/) |
+| Networking | [Networking](./Networking/) |
 | Network Security | Nmap reconnaissance and Wireshark traffic analysis |
 | Vulnerability Assessment | [Apex Healthcare assessment](./Projects/apex-healthcare/) |
 | Web Security | Burp Suite, Gobuster and SQLMap lab practice |
@@ -51,6 +55,8 @@ I am building practical cybersecurity experience through structured training, ha
 | Area | What I Practice | Evidence |
 |---|---|---|
 | 🛡️ SOC / Blue Team | Logs, SIEM, investigation | [SOC & Blue Team](./SOC%20%26%20Blue%20Team/) |
+| 🔴 Red Team | Reconnaissance, exploitation, offensive security | [Red Team](./Red%20Team/) |
+| 🌐 Networking | Network fundamentals, reconnaissance, packet analysis | [Networking](./Networking/) |
 | 📁 Projects | Security projects, assessments, investigations and reports | [Projects](./Projects/) |
 | 🎓 Certifications | Verified credentials and training | [Certifications](./Certifications/) |
 | ⚙️ Scripts | Security automation and analysis utilities | [Scripts](./Scripts/) |
