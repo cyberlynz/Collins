@@ -1,6 +1,6 @@
 # 📁 Security Projects
 
-This section contains larger end-to-end cybersecurity projects that demonstrate multiple skills in one assessment.
+This section contains cybersecurity projects
 
 ## Featured Project
 
