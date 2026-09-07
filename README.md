@@ -6,13 +6,13 @@ Welcome to my cybersecurity portfolio. This repository documents my progression 
 
 The purpose of this portfolio is simple: **show the work, not just the skill list.**
 
-Each completed project or lab should document the objective, environment, methodology, commands/tools used, evidence, findings, lessons learned, and remediation where applicable.
+Each completed project, lab, or CTF should document the objective, environment, methodology, commands/tools used, evidence, findings, lessons learned, and remediation where applicable.
 
 ---
 
 ## 👨‍💻 About Me
 
-I am building practical cybersecurity experience through structured training, hands-on labs, security assessments, and independent practice.
+I am building practical cybersecurity experience through structured training, hands-on labs, security assessments, CTFs, and independent practice.
 
 ### Current Focus
 
@@ -40,6 +40,8 @@ I am building practical cybersecurity experience through structured training, ha
 | 🔓 Privilege Escalation | Linux and Windows techniques | [Privilege Escalation](./06-privilege-escalation/) |
 | 🏢 Active Directory | Enumeration and attack paths | [Active Directory](./07-active-directory/) |
 | 📁 Projects | Larger end-to-end security work | [Projects](./08-projects/) |
+| 🧪 TryHackMe Labs | Completed rooms and practical exercises | [TryHackMe Labs](./09-tryhackme-labs/) |
+| 🚩 CTFs | Capture the Flag challenges and write-ups | [CTFs](./10-ctfs/) |
 
 ---
 
@@ -75,6 +77,18 @@ A practical OSINT project focused on username-based reconnaissance and investiga
 
 ➡️ [View project repository](https://github.com/Collinsokiks/WhatsMyName)
 
+### TryHackMe Labs
+
+A growing collection of documented TryHackMe rooms showing practical learning across security domains.
+
+➡️ [View TryHackMe Labs](./09-tryhackme-labs/)
+
+### CTFs
+
+Capture the Flag challenges documented to demonstrate practical problem-solving, enumeration, analysis, and exploitation skills.
+
+➡️ [View CTFs](./10-ctfs/)
+
 ### Legacy Systems Security Assessment
 
 **From Vulnerability to Compliance: Securing Legacy Systems at Apex Healthcare Solutions**
@@ -91,7 +105,7 @@ The table below will grow as I complete and document more practical work.
 
 | Skill | Proof I intend to document |
 |---|---|
-| Nmap | Host discovery, port scanning, service enumeration |
+| Nmap | Network enumeration and TryHackMe/CTF reconnaissance |
 | Wireshark | PCAP analysis, HTTP investigation, traffic filtering |
 | Burp Suite | Web request interception and security testing |
 | Nessus | Vulnerability scanning and assessment |
@@ -120,6 +134,8 @@ Every substantial portfolio entry follows this structure:
 8. **Remediation** — How could the issue be addressed?
 9. **Lessons Learned** — What did the exercise teach me?
 
+For CTFs, the documentation also records the challenge category, solution path, and flag where publication is permitted.
+
 This structure is designed to make the portfolio easy for a recruiter or technical reviewer to follow.
 
 ---
@@ -139,6 +155,8 @@ This structure is designed to make the portfolio easy for a recruiter or technic
 - [x] Active Directory security labs
 - [x] SIEM / log analysis practice
 - [x] Vulnerability assessment practice
+- [x] TryHackMe practical labs
+- [x] CTF practice
 - [ ] Build out detailed evidence for each completed lab
 - [ ] Expand SOC investigation portfolio
 - [ ] Expand detection and incident-response documentation
@@ -151,13 +169,14 @@ This structure is designed to make the portfolio easy for a recruiter or technic
 - Demonstrate the reasoning behind security findings.
 - Build stronger SOC and security-analysis evidence.
 - Develop repeatable investigation and reporting skills.
+- Document TryHackMe labs and CTFs as evidence of hands-on practice.
 - Maintain a portfolio that can be reviewed alongside my CV and LinkedIn profile.
 
 ---
 
 ## 🔐 Responsible Use
 
-All security testing documented here is performed in authorised training environments, intentionally vulnerable machines, or systems for which I have permission to test.
+All security testing documented here is performed in authorised training environments, intentionally vulnerable machines, CTF environments, or systems for which I have permission to test.
 
 No real credentials, secrets, private keys, tokens, or sensitive personal information should be committed to this repository.
 
