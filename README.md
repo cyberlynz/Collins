@@ -16,7 +16,7 @@ Each substantial project or lab documents the objective, scope, environment, met
 
 **Junior Cybersecurity Analyst | SOC Analyst | Security Operations | Vulnerability Assessment**
 
-I am building practical cybersecurity experience through structured training, hands-on labs, security assessments, TryHackMe challenges, CTFs, and independent practice.
+I am building practical cybersecurity experience through structured training, hands-on labs, security assessments, and independent practice.
 
 ### Core Areas
 
@@ -40,7 +40,7 @@ I am building practical cybersecurity experience through structured training, ha
 | Vulnerability Assessment | Nessus assessment and legacy-system security work |
 | Web Security | Burp Suite, Gobuster and SQLMap lab practice |
 | OSINT | WhatsMyName investigation project |
-| Pentesting | Authorised TryHackMe labs and CTF challenges |
+| Pentesting | Authorised practical lab and CTF work |
 | Risk Assessment | Apex Healthcare legacy-system assessment |
 | Scripting | Bash and planned security-analysis automation |
 
@@ -50,12 +50,11 @@ I am building practical cybersecurity experience through structured training, ha
 
 | Area | What I Practice | Evidence |
 |---|---|---|
-| 🛡️ SOC / Blue Team | Logs, SIEM, investigation | [SOC & Blue Team](./05-soc-blue-team/) |
-| 📁 Projects | Larger end-to-end security work | [Projects](./08-projects/) |
-| 🧪 TryHackMe | Labs, rooms, CTF challenges and write-ups | [TryHackMe](./09-tryhackme/) |
-| 🎓 Certifications | Verified credentials and training | [Certifications](./11-certifications/) |
-| 📋 Security Reports | Professional-style assessments and investigations | [Security Reports](./12-security-reports/) |
-| ⚙️ Scripts | Security automation and analysis utilities | [Scripts](./13-scripts/) |
+| 🛡️ SOC / Blue Team | Logs, SIEM, investigation | [SOC & Blue Team](./SOC%20%26%20Blue%20Team/) |
+| 📁 Projects | Larger end-to-end security work | [Projects](./Projects/) |
+| 🎓 Certifications | Verified credentials and training | [Certifications](./Certifications/) |
+| 📋 Security Reports | Professional-style assessments and investigations | [Security Reports](./Security%20Reports/) |
+| ⚙️ Scripts | Security automation and analysis utilities | [Scripts](./Scripts/) |
 
 ---
 
@@ -79,13 +78,7 @@ A practical OSINT project focused on username-based reconnaissance and investiga
 
 A capstone project covering vulnerability identification, risk analysis, and remediation recommendations for legacy systems.
 
-➡️ [View project](./08-projects/apex-healthcare/)
-
-### 🧪 TryHackMe Lab & CTF Portfolio
-
-A growing collection of practical rooms and CTF challenges documenting reconnaissance, enumeration, exploitation, analysis, investigation, and lessons learned.
-
-➡️ [View TryHackMe](./09-tryhackme/)
+➡️ [View project](./Projects/apex-healthcare/)
 
 ---
 
@@ -113,7 +106,7 @@ This table is intended to point recruiters toward evidence rather than simply li
 
 | Skill | Proof of Work |
 |---|---|
-| Nmap | Network enumeration and TryHackMe/CTF reconnaissance |
+| Nmap | Network enumeration and practical reconnaissance |
 | Wireshark | PCAP analysis, HTTP investigation, traffic filtering |
 | Burp Suite | Web request interception and security testing |
 | Nessus | Vulnerability scanning and assessment |
@@ -140,7 +133,7 @@ Every substantial portfolio entry should follow this structure:
 9. **Remediation** — How could the issue be addressed?
 10. **Lessons Learned** — What did the exercise teach me?
 
-For SOC investigations, include a timeline, indicators, detection logic, and MITRE ATT&CK mapping where appropriate. For CTFs, document the reasoning and solution path without publishing restricted challenge material.
+For SOC investigations, include a timeline, indicators, detection logic, and MITRE ATT&CK mapping where appropriate. For practical challenge work, document the reasoning and solution path without publishing restricted material.
 
 ---
 
@@ -157,8 +150,8 @@ For SOC investigations, include a timeline, indicators, detection logic, and MIT
 - [x] Guided web penetration testing
 - [x] SIEM / log analysis practice
 - [x] Vulnerability assessment practice
-- [x] TryHackMe practical labs and CTFs
-- [ ] Convert completed labs into detailed evidence-based write-ups
+- [x] Practical lab and CTF work
+- [ ] Convert completed work into detailed evidence-based write-ups
 - [ ] Build three strong SOC investigation case studies
 - [ ] Build professional vulnerability assessment reports
 - [ ] Add security-analysis automation scripts
