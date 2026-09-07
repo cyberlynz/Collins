@@ -51,6 +51,7 @@ I am building practical cybersecurity experience through structured training, ha
 | Area | What I Practice | Evidence |
 |---|---|---|
 | 🛡️ SOC / Blue Team | Logs, SIEM, investigation | [SOC & Blue Team](./SOC%20%26%20Blue%20Team/) |
+| 🧪 TryHackMe | Hands-on labs, CTFs, and technical writeups | [TryHackMe](./TryHackMe/) |
 | 📁 Projects | Larger end-to-end security work | [Projects](./Projects/) |
 | 🎓 Certifications | Verified credentials and training | [Certifications](./Certifications/) |
 | 📋 Security Reports | Professional-style assessments and investigations | [Security Reports](./Security%20Reports/) |
