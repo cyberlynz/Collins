@@ -35,14 +35,14 @@ I am building practical cybersecurity experience through structured training, ha
 
 | Area | Evidence |
 |---|---|
-| SOC / SIEM | Log analysis and security-event investigation |
+| SOC / SIEM | [Log Analysis with SIEM](./SOC%20%26%20Blue%20Team/log-analysis-with-siem/) |
 | Network Security | Nmap reconnaissance and Wireshark traffic analysis |
-| Vulnerability Assessment | Nessus assessment and legacy-system security work |
+| Vulnerability Assessment | [Apex Healthcare assessment](./Projects/apex-healthcare/) |
 | Web Security | Burp Suite, Gobuster and SQLMap lab practice |
-| OSINT | WhatsMyName investigation project |
+| OSINT | [WhatsMyName project](https://github.com/Collinsokiks/WhatsMyName) |
 | Pentesting | Authorised practical lab and CTF work |
-| Risk Assessment | Apex Healthcare legacy-system assessment |
-| Scripting | Bash and planned security-analysis automation |
+| Risk Assessment | [Apex Healthcare assessment](./Projects/apex-healthcare/) |
+| Scripting | [Security Scripts](./Scripts/) |
 
 ---
 
@@ -51,21 +51,21 @@ I am building practical cybersecurity experience through structured training, ha
 | Area | What I Practice | Evidence |
 |---|---|---|
 | 🛡️ SOC / Blue Team | Logs, SIEM, investigation | [SOC & Blue Team](./SOC%20%26%20Blue%20Team/) |
-| 🧪 TryHackMe | Hands-on labs, CTFs, and technical writeups | [TryHackMe](./TryHackMe/) |
-| 📁 Projects | Larger end-to-end security work | [Projects](./Projects/) |
+| 📁 Projects | Security projects, assessments, investigations and reports | [Projects](./Projects/) |
 | 🎓 Certifications | Verified credentials and training | [Certifications](./Certifications/) |
-| 📋 Security Reports | Professional-style assessments and investigations | [Security Reports](./Security%20Reports/) |
 | ⚙️ Scripts | Security automation and analysis utilities | [Scripts](./Scripts/) |
+| 🧰 Templates | Reusable write-up and assessment templates | [Templates](./templates/) |
 
 ---
 
 ## ⭐ Featured Projects
 
-### 🛡️ Log Analysis with SIEM — TryHackMe
+### 🛡️ Log Analysis with SIEM
 
 A hands-on investigation focused on analysing security logs and using SIEM concepts to identify relevant events.
 
-➡️ [View project repository](https://github.com/Collinsokiks/Log-Analysis-with-SIEM-TryHackMe)
+➡️ [View project](./SOC%20%26%20Blue%20Team/log-analysis-with-siem/)
+➡️ [Full project repository](https://github.com/Collinsokiks/Log-Analysis-with-SIEM-TryHackMe)
 
 ### 🕵️ WhatsMyName — OSINT Practice
 
@@ -103,8 +103,6 @@ A capstone project covering vulnerability identification, risk analysis, and rem
 
 ## 📊 Skills → Proof of Work
 
-This table is intended to point recruiters toward evidence rather than simply list technologies.
-
 | Skill | Proof of Work |
 |---|---|
 | Nmap | Network enumeration and practical reconnaissance |
@@ -134,8 +132,6 @@ Every substantial portfolio entry should follow this structure:
 9. **Remediation** — How could the issue be addressed?
 10. **Lessons Learned** — What did the exercise teach me?
 
-For SOC investigations, include a timeline, indicators, detection logic, and MITRE ATT&CK mapping where appropriate. For practical challenge work, document the reasoning and solution path without publishing restricted material.
-
 ---
 
 ## 📈 Learning Progress
@@ -157,17 +153,6 @@ For SOC investigations, include a timeline, indicators, detection logic, and MIT
 - [ ] Build professional vulnerability assessment reports
 - [ ] Add security-analysis automation scripts
 - [ ] Expand detection and incident-response documentation
-
----
-
-## 🎯 Portfolio Goals
-
-- Demonstrate practical cybersecurity ability through evidence.
-- Show the reasoning behind security findings and investigations.
-- Build strong SOC and security-analysis case studies.
-- Develop repeatable investigation and reporting skills.
-- Demonstrate technical writing alongside technical execution.
-- Maintain a portfolio that can be reviewed alongside my CV and LinkedIn profile.
 
 ---
 
