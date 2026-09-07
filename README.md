@@ -4,19 +4,24 @@
 
 Welcome to my cybersecurity portfolio. This repository documents my progression from cybersecurity fundamentals into hands-on security operations, vulnerability assessment, network analysis, web security, penetration testing, and defensive security.
 
-The purpose of this portfolio is simple: **show the work, not just the skill list.**
+The goal is simple: **show the work, not just the skill list.**
 
-Each completed project, lab, or CTF should document the objective, environment, methodology, commands/tools used, evidence, findings, lessons learned, and remediation where applicable.
+Each substantial project or lab documents the objective, scope, environment, methodology, tools and commands, evidence, findings, impact, remediation, and lessons learned.
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Cybersecurity Profile
 
-I am building practical cybersecurity experience through structured training, hands-on labs, security assessments, CTFs, and independent practice.
+### Target Roles
 
-### Current Focus
+**Junior Cybersecurity Analyst | SOC Analyst | Security Operations | Vulnerability Assessment**
+
+I am building practical cybersecurity experience through structured training, hands-on labs, security assessments, TryHackMe challenges, CTFs, and independent practice.
+
+### Core Areas
 
 - Security Operations (SOC)
+- Log Analysis & SIEM
 - Vulnerability Assessment
 - Network Security & Traffic Analysis
 - Web Application Security
@@ -25,6 +30,23 @@ I am building practical cybersecurity experience through structured training, ha
 - Active Directory
 - Incident Investigation
 - OSINT
+
+---
+
+## 🎯 Recruiter Snapshot
+
+| Area | Evidence |
+|---|---|
+| SOC / SIEM | Log analysis and security-event investigation |
+| Network Security | Nmap reconnaissance and Wireshark traffic analysis |
+| Vulnerability Assessment | Nessus assessment and legacy-system security work |
+| Web Security | Burp Suite, Gobuster and SQLMap lab practice |
+| OSINT | WhatsMyName investigation project |
+| Pentesting | Authorised TryHackMe labs and CTF challenges |
+| Linux | Enumeration and privilege-escalation labs |
+| Windows / AD | Windows and Active Directory security labs |
+| Risk Assessment | Apex Healthcare legacy-system assessment |
+| Scripting | Bash and planned security-analysis automation |
 
 ---
 
@@ -40,8 +62,40 @@ I am building practical cybersecurity experience through structured training, ha
 | 🔓 Privilege Escalation | Linux and Windows techniques | [Privilege Escalation](./06-privilege-escalation/) |
 | 🏢 Active Directory | Enumeration and attack paths | [Active Directory](./07-active-directory/) |
 | 📁 Projects | Larger end-to-end security work | [Projects](./08-projects/) |
-| 🧪 TryHackMe Labs | Completed rooms and practical exercises | [TryHackMe Labs](./09-tryhackme-labs/) |
-| 🚩 CTFs | Capture the Flag challenges and write-ups | [CTFs](./10-ctfs/) |
+| 🧪 TryHackMe | Labs, rooms, CTF challenges and write-ups | [TryHackMe](./09-tryhackme/) |
+| 🎓 Certifications | Verified credentials and training | [Certifications](./11-certifications/) |
+| 📋 Security Reports | Professional-style assessments and investigations | [Security Reports](./12-security-reports/) |
+| ⚙️ Scripts | Security automation and analysis utilities | [Scripts](./13-scripts/) |
+
+---
+
+## ⭐ Featured Projects
+
+### 🛡️ Log Analysis with SIEM — TryHackMe
+
+A hands-on investigation focused on analysing security logs and using SIEM concepts to identify relevant events.
+
+➡️ [View project repository](https://github.com/Collinsokiks/Log-Analysis-with-SIEM-TryHackMe)
+
+### 🕵️ WhatsMyName — OSINT Practice
+
+A practical OSINT project focused on username-based reconnaissance and investigation.
+
+➡️ [View project repository](https://github.com/Collinsokiks/WhatsMyName)
+
+### 🔎 Legacy Systems Security Assessment
+
+**From Vulnerability to Compliance: Securing Legacy Systems at Apex Healthcare Solutions**
+
+A capstone project covering vulnerability identification, risk analysis, and remediation recommendations for legacy systems.
+
+➡️ [View project](./08-projects/apex-healthcare/)
+
+### 🧪 TryHackMe Lab & CTF Portfolio
+
+A growing collection of practical rooms and CTF challenges documenting reconnaissance, enumeration, exploitation, analysis, investigation, and lessons learned.
+
+➡️ [View TryHackMe](./09-tryhackme/)
 
 ---
 
@@ -63,53 +117,17 @@ I am building practical cybersecurity experience through structured training, ha
 
 ---
 
-## ⭐ Featured Work
-
-### Log Analysis with SIEM — TryHackMe
-
-A hands-on investigation focused on analysing security logs and using SIEM concepts to identify relevant events.
-
-➡️ [View project repository](https://github.com/Collinsokiks/Log-Analysis-with-SIEM-TryHackMe)
-
-### WhatsMyName — OSINT Practice
-
-A practical OSINT project focused on username-based reconnaissance and investigation.
-
-➡️ [View project repository](https://github.com/Collinsokiks/WhatsMyName)
-
-### TryHackMe Labs
-
-A growing collection of documented TryHackMe rooms showing practical learning across security domains.
-
-➡️ [View TryHackMe Labs](./09-tryhackme-labs/)
-
-### CTFs
-
-Capture the Flag challenges documented to demonstrate practical problem-solving, enumeration, analysis, and exploitation skills.
-
-➡️ [View CTFs](./10-ctfs/)
-
-### Legacy Systems Security Assessment
-
-**From Vulnerability to Compliance: Securing Legacy Systems at Apex Healthcare Solutions**
-
-A capstone project covering vulnerability identification, risk analysis, and remediation recommendations for legacy systems.
-
-➡️ [View project](./08-projects/apex-healthcare/)
-
----
-
 ## 📊 Skills → Proof of Work
 
-The table below will grow as I complete and document more practical work.
+This table is intended to point recruiters toward evidence rather than simply list technologies.
 
-| Skill | Proof I intend to document |
+| Skill | Proof of Work |
 |---|---|
 | Nmap | Network enumeration and TryHackMe/CTF reconnaissance |
 | Wireshark | PCAP analysis, HTTP investigation, traffic filtering |
 | Burp Suite | Web request interception and security testing |
 | Nessus | Vulnerability scanning and assessment |
-| Metasploit | Controlled exploitation in lab environments |
+| Metasploit | Controlled exploitation in authorised lab environments |
 | Gobuster | Web/content enumeration |
 | SQLMap | SQL injection testing in authorised labs |
 | Linux | Enumeration and privilege escalation labs |
@@ -122,21 +140,20 @@ The table below will grow as I complete and document more practical work.
 
 ## 📝 Documentation Standard
 
-Every substantial portfolio entry follows this structure:
+Every substantial portfolio entry should follow this structure:
 
 1. **Objective** — What was I trying to determine or accomplish?
-2. **Environment** — What system, lab, VM, or dataset was used?
-3. **Methodology** — What steps did I follow?
-4. **Tools & Commands** — What did I actually use?
-5. **Evidence** — Screenshots, terminal output, packet captures, logs, or other permitted evidence.
-6. **Findings** — What did I discover?
-7. **Impact** — Why does the finding matter?
-8. **Remediation** — How could the issue be addressed?
-9. **Lessons Learned** — What did the exercise teach me?
+2. **Scope** — What was authorised and in scope?
+3. **Environment** — What system, lab, VM, or dataset was used?
+4. **Methodology** — What steps did I follow?
+5. **Tools & Commands** — What did I actually use?
+6. **Evidence** — Screenshots, terminal output, packet captures, logs, or other permitted evidence.
+7. **Findings** — What did I discover?
+8. **Impact** — Why does the finding matter?
+9. **Remediation** — How could the issue be addressed?
+10. **Lessons Learned** — What did the exercise teach me?
 
-For CTFs, the documentation also records the challenge category, solution path, and flag where publication is permitted.
-
-This structure is designed to make the portfolio easy for a recruiter or technical reviewer to follow.
+For SOC investigations, include a timeline, indicators, detection logic, and MITRE ATT&CK mapping where appropriate. For CTFs, document the reasoning and solution path without publishing restricted challenge material.
 
 ---
 
@@ -155,21 +172,22 @@ This structure is designed to make the portfolio easy for a recruiter or technic
 - [x] Active Directory security labs
 - [x] SIEM / log analysis practice
 - [x] Vulnerability assessment practice
-- [x] TryHackMe practical labs
-- [x] CTF practice
-- [ ] Build out detailed evidence for each completed lab
-- [ ] Expand SOC investigation portfolio
+- [x] TryHackMe practical labs and CTFs
+- [ ] Convert completed labs into detailed evidence-based write-ups
+- [ ] Build three strong SOC investigation case studies
+- [ ] Build professional vulnerability assessment reports
+- [ ] Add security-analysis automation scripts
 - [ ] Expand detection and incident-response documentation
 
 ---
 
 ## 🎯 Portfolio Goals
 
-- Document practical cybersecurity work consistently.
-- Demonstrate the reasoning behind security findings.
-- Build stronger SOC and security-analysis evidence.
+- Demonstrate practical cybersecurity ability through evidence.
+- Show the reasoning behind security findings and investigations.
+- Build strong SOC and security-analysis case studies.
 - Develop repeatable investigation and reporting skills.
-- Document TryHackMe labs and CTFs as evidence of hands-on practice.
+- Demonstrate technical writing alongside technical execution.
 - Maintain a portfolio that can be reviewed alongside my CV and LinkedIn profile.
 
 ---
