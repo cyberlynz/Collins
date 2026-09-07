@@ -4,6 +4,18 @@ This section contains practical cybersecurity projects, security assessments, in
 
 ## Featured Projects
 
+### 🛡️ Log Analysis with SIEM
+
+A hands-on security log analysis and SIEM investigation project.
+
+➡️ [View project](https://github.com/Collinsokiks/Log-Analysis-with-SIEM-TryHackMe)
+
+### 🕵️ WhatsMyName — OSINT Practice
+
+A practical OSINT project focused on username-based reconnaissance and investigation.
+
+➡️ [View project](https://github.com/Collinsokiks/WhatsMyName)
+
 ### 🔎 From Vulnerability to Compliance: Securing Legacy Systems at Apex Healthcare Solutions
 
 A cybersecurity capstone focused on identifying vulnerabilities in legacy systems, analysing risk, and developing security recommendations.
@@ -37,14 +49,3 @@ Each substantial project should document:
 ## Adding a New Project
 
 Create a dedicated folder under `Projects/` with its own `README.md`, then add a link to it in this index.
-
-Example:
-
-```text
-Projects/
-├── README.md
-├── project-name/
-│   └── README.md
-└── another-project/
-    └── README.md
-```
