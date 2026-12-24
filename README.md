@@ -2,7 +2,7 @@
 
 > Ethical hacking, penetration testing labs, security projects, and practical learning documented with evidence.
 
-This repository is a structured record of my cybersecurity development. It brings together substantial projects, internship experience, and TryHackMe learning write-ups.
+This repository brings together substantial cybersecurity projects, internship experience, and TryHackMe learning write-ups.
 
 ## Portfolio
 
@@ -27,11 +27,11 @@ Kali Linux · Nmap · Wireshark · Burp Suite · Metasploit · Gobuster · SQLMa
 
 ## Documentation Approach
 
-Substantial entries aim to include the objective, authorised scope, lab environment, methodology, tools, evidence, findings, impact, remediation, and lessons learned. Screenshots and outputs are included where permitted and useful.
+Substantial entries aim to include the objective, authorised scope, lab environment, methodology, tools, evidence, findings, impact, remediation, and lessons learned. Include screenshots and outputs where permitted and useful.
 
 ## Responsible Use
 
-All testing documented here is limited to authorised labs, CTFs, intentionally vulnerable environments, or systems for which permission has been granted. Sensitive information, credentials, tokens, private keys, and restricted platform answers must not be published.
+All testing documented here is limited to authorised labs, CTFs, intentionally vulnerable environments, or systems for which permission has been granted. Do not publish sensitive information, credentials, tokens, private keys, or restricted platform answers.
 
 ---
 *Practical learning. Clear evidence. Continuous improvement.*
