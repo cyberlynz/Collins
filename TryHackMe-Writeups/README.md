@@ -2,6 +2,10 @@
 
 This section contains personal notes and permitted documentation from TryHackMe rooms and learning paths.
 
+## Room write-ups
+
+- [Overheard at Breakfast — OSINT](overheard-at-breakfast/README.md): conversation clue analysis, email hashing, Gravatar profile discovery, and Base64 decoding.
+
 ## Suggested categories
 
 - Pre Security
