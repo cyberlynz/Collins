@@ -23,7 +23,6 @@ The main thing I learned is that an email address can lead to a profile, even wh
 - Work out which online service Lambo was describing.
 - Find the hidden profile and get the flag.
 - Understand the privacy risk this shows.
-
 ## 3. Key Terms I Learned
 
 - **OSINT:** collecting and analysing information that is publicly available.
@@ -31,7 +30,6 @@ The main thing I learned is that an email address can lead to a profile, even wh
 - **Hash:** a fixed-length value made from some input. It cannot simply be reversed, but the same input always gives the same value.
 - **Base64:** a way of writing data as text. It is encoding, not encryption, so anyone can decode it.
 - **Gravatar:** a service that links a profile picture and profile details to an email address.
-
 ## 4. Tools Used
 
 | Tool | What I used it for |
@@ -70,7 +68,7 @@ My idea was that the tool was Gravatar. It starts with "G", it lets a user build
 
 Gravatar identifies a profile by a hash of the email address. The address should have no extra spaces and be in lowercase. I used this command:
 
-```bash
+```
 echo -n "lambobytelotushotel@gmail.com" | sha256sum
 ```
 
@@ -102,7 +100,7 @@ It took me to gravatar.com/cheerfullysongf28e3c3716, which was a profile named L
 
 The string was made of letters and numbers, so it looked like Base64. I decoded it with this command:
 
-```bash
+```
 echo "VEhNe1MzY3JlVF9QcjBmaWwzX0g0c19iMzNuX0lkZW50MWZpM2R9" | base64 -d
 ```
 
@@ -154,3 +152,4 @@ In this room, I started with a chat and picked out the details that mattered: an
 The room showed me that no system needed to be exploited to find this profile. A few details shared in a normal conversation were enough. It also showed me that a hashed email can still be traced by someone who knows the address, and that Base64 does not protect information.
 
 My main takeaway is to be careful about what I share and to check which public profiles are linked to my email addresses.
+
