@@ -13,7 +13,7 @@ This report explains how I completed the Overheard at Breakfast room. I was give
 
 The main thing I learned is that an email address can lead to a profile, even when the owner talks about having wiped everything.
 
-![The room page showing 100% completion.](images/00-room-completed.png)
+![The room page showing 100% completion.](00-room-completed.png)
 
 *Screenshot: The room page showing 100% completion.*
 
@@ -43,7 +43,7 @@ The main thing I learned is that an email address can lead to a profile, even wh
 
 I read the chat and separated the useful details from the small talk.
 
-![The conversation I was given.](images/01-conversation.png)
+![The conversation I was given.](01-conversation.png)
 
 *Screenshot: The conversation I was given.*
 
@@ -78,7 +78,7 @@ The **-n** option stops echo from adding a new line. A new line would change the
 d43faafe9d7f056793bd037b8d6e321acad985c222d83775b10d6539e301e931
 ```
 
-![Hashing the email address in my Kali terminal.](images/03-hash.png)
+![Hashing the email address in my Kali terminal.](03-hash.png)
 
 *Screenshot: Hashing the email address in my Kali terminal.*
 
@@ -92,7 +92,7 @@ https://gravatar.com/d43faafe9d7f056793bd037b8d6e321acad985c222d83775b10d6539e30
 
 It took me to gravatar.com/cheerfullysongf28e3c3716, which was a profile named Lambo at Byte Lotus Hotel. The avatar also matched the one in the chat, which helped me confirm it was the right person. The bio said that email hashes follow you to places you did not expect, and it ended with an encoded string.
 
-![The hidden profile with the encoded string in the bio.](images/02-gravatar-profile.png)
+![The hidden profile with the encoded string in the bio.](02-gravatar-profile.png)
 
 *Screenshot: The hidden profile with the encoded string in the bio.*
 
@@ -110,7 +110,7 @@ The result was in the TryHackMe flag format:
 THM{S3creT_Pr0fil3_H4s_b33n_Ident1fi3d}
 ```
 
-![Decoding the string to get the flag.](images/04-flag.png)
+![Decoding the string to get the flag.](04-flag.png)
 
 *Screenshot: Decoding the string to get the flag.*
 
