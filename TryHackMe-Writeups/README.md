@@ -12,19 +12,6 @@ This section contains personal notes and permitted documentation from TryHackMe 
 - SOC Level 1
 - Standalone rooms and practical exercises
 
-## Suggested room structure
-
-```text
-TryHackMe-Writeups/
-├── Networking/
-├── Linux/
-├── Reconnaissance/
-├── Web-Security/
-├── Privilege-Escalation/
-├── Windows/
-└── SOC-and-Log-Analysis/
-```
-
 ## Write-up standard
 
 For each room or exercise, document the learning objectives, concepts, tools, methodology, observations, evidence you are allowed to share, and lessons learned.
