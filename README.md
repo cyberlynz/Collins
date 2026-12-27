@@ -14,11 +14,6 @@ I use this repository as the central index for my cybersecurity portfolio. I org
 
 ## Featured work
 
-### Independent security work
-
-- [CVE-2024-21413 — MonikerLink research lab](https://github.com/cyberlynz/CVE-2024-21413): I use this repository to document lab-focused vulnerability research, a Python proof of concept, and supporting technical notes. I only use the proof of concept in an authorised environment.
-- [AI Red Teamer](https://github.com/cyberlynz/Ai-RED-TEAMER): my independent collection of hands-on AI security and red-team labs.
-
 ### Practical assessments and internship work
 
 - [Apex Healthcare — Legacy Systems Security Assessment](./Projects/): I documented my capstone assessment of legacy systems, the vulnerabilities I identified, their potential impact, and remediation recommendations.
