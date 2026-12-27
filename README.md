@@ -16,7 +16,7 @@ I use this repository as the central index for my cybersecurity portfolio. I org
 
 ### Practical assessments and internship work
 
-- [Apex Healthcare — Legacy Systems Security Assessment](./Projects/): I documented my capstone assessment of legacy systems, the vulnerabilities I identified, their potential impact, and remediation recommendations.
+- [Apex Healthcare — Legacy Systems Security Assessment](./Projects/apex-healthcare/README.md): I documented my capstone assessment of legacy systems, the vulnerabilities I identified, their potential impact, and remediation recommendations.
 - [NetworkWalks — Mediroza General Hospital Assessment](https://github.com/cyberlynz/NETWORKWALKS/tree/main/WEEK%204): I documented a practical penetration-testing assessment completed as part of my training.
 - [TechBiz Academy — Internship Portfolio](https://github.com/cyberlynz/TECHBIZ): I documented six weeks of practical cybersecurity tasks, reports, and capstone work from my completed internship.
 
