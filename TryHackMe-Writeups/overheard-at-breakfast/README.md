@@ -23,6 +23,7 @@ The main thing I learned is that an email address can lead to a profile, even wh
 - Work out which online service Lambo was describing.
 - Find the hidden profile and get the flag.
 - Understand the privacy risk this shows.
+
 ## 3. Key Terms I Learned
 
 - **OSINT:** collecting and analysing information that is publicly available.
@@ -30,6 +31,7 @@ The main thing I learned is that an email address can lead to a profile, even wh
 - **Hash:** a fixed-length value made from some input. It cannot simply be reversed, but the same input always gives the same value.
 - **Base64:** a way of writing data as text. It is encoding, not encryption, so anyone can decode it.
 - **Gravatar:** a service that links a profile picture and profile details to an email address.
+
 ## 4. Tools Used
 
 | Tool | What I used it for |
@@ -68,13 +70,13 @@ My idea was that the tool was Gravatar. It starts with "G", it lets a user build
 
 Gravatar identifies a profile by a hash of the email address. The address should have no extra spaces and be in lowercase. I used this command:
 
-```
+```bash
 echo -n "lambobytelotushotel@gmail.com" | sha256sum
 ```
 
 The **-n** option stops echo from adding a new line. A new line would change the input and give a completely different hash. This was the output:
 
-```
+```text
 d43faafe9d7f056793bd037b8d6e321acad985c222d83775b10d6539e301e931
 ```
 
@@ -86,7 +88,7 @@ d43faafe9d7f056793bd037b8d6e321acad985c222d83775b10d6539e301e931
 
 I added the hash to the end of the Gravatar address and opened it in my browser:
 
-```
+```text
 https://gravatar.com/d43faafe9d7f056793bd037b8d6e321acad985c222d83775b10d6539e301e931
 ```
 
@@ -100,19 +102,17 @@ It took me to gravatar.com/cheerfullysongf28e3c3716, which was a profile named L
 
 The string was made of letters and numbers, so it looked like Base64. I decoded it with this command:
 
-```
-echo "VEhNe1MzY3JlVF9QcjBmaWwzX0g0c19iMzNuX0lkZW50MWZpM2R9" | base64 -d
+```bash
+echo "<encoded-string>" | base64 -d
 ```
 
 The result was in the TryHackMe flag format:
 
-```
-THM{S3creT_Pr0fil3_H4s_b33n_Ident1fi3d}
+```text
+THM{REDACTED}
 ```
 
-![Decoding the string to get the flag.](images/04-flag.png)
-
-*Screenshot: Decoding the string to get the flag.*
+I have redacted the flag from this public write-up.
 
 ## 7. Why This Worked
 
@@ -152,4 +152,3 @@ In this room, I started with a chat and picked out the details that mattered: an
 The room showed me that no system needed to be exploited to find this profile. A few details shared in a normal conversation were enough. It also showed me that a hashed email can still be traced by someone who knows the address, and that Base64 does not protect information.
 
 My main takeaway is to be careful about what I share and to check which public profiles are linked to my email addresses.
-
