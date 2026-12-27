@@ -1,103 +1,108 @@
-# From Vulnerability to Compliance: Securing Legacy Systems at Apex Healthcare Solutions
+# Securing Legacy Systems at Apex Healthcare Solutions
 
 ## Executive Summary
 
-Apex Healthcare Solutions security team conducted an internal vulnerability assessment to identify multiple weaknesses across two legacy systems, Kioptrix and Metasploitable 2 that were discovered running inside the organization's environment. The assessment identified multiple security vulnerabilities that increase the risk of unauthorized access, data breaches, service disruption, and regulatory compliance issues.
+For my capstone project, I assessed two intentionally vulnerable legacy-system environments, Kioptrix and Metasploitable 2, using a practical vulnerability-assessment approach. I reviewed exposed services, investigated known weaknesses, considered their potential impact, and documented remediation recommendations.
 
-Based on the assessment, the security team identified six vulnerabilities across the two legacy systems. These include outdated software, insecure network services, weak authentication mechanisms, and system misconfigurations that could be exploited to gain unauthorized access or compromise sensitive organizational data if not remediated.
+My assessment identified six vulnerabilities across the two lab systems. The issues covered outdated software, insecure network services, weak authentication, and system misconfiguration. If similar weaknesses were present in a real organisation, they could increase the risk of unauthorised access, data exposure, or service disruption.
 
-The concerns of the management regarding the two legacy systems are highly justified if these vulnerabilities are not remediated:
+I grouped the potential business impacts into the following areas:
 
-- Unauthorized Access: Malicious actors could gain unauthorized access to systems or sensitive information through weak authentication and outdated services
-- Data Breaches: Exposure of Patient and organizational data, which may have a legal, financial or operational consequence.
-- Service Disruption: System crashes may occur on successful attacks which may halt the availability of the digital patient records
-- Regulatory compliance violations: may lead to regulatory fines and could damage the reputation of the organization
+- **Unauthorised access:** Weak authentication and vulnerable services could provide an attacker with a route into a system.
+- **Data exposure:** Compromised services or accounts could expose sensitive organisational information.
+- **Service disruption:** Successful exploitation could affect the availability or integrity of systems.
+- **Governance and compliance concerns:** Inadequate patching and access controls could create operational and regulatory risks.
 
-Apex Healthcare Solutions can reduce the risks identified during the assessment by implementing the following recommendations, which are intended to strengthen the security posture of the organization:
+I recommend a combination of technical remediation and stronger security-management practices to reduce these risks.
 
-- Technical Security Controls: Apply security patches, upgrade outdated software, disable insecure services, and strengthen access controls
-- Administrative Governance Policies: Establish and enforce standardized Vulnerability, Patch, Access, and Password Management policies to prevent future occurrence.
+## Assessment Scope and Method
 
-## Vulnerability Identification
+I used the Kioptrix and Metasploitable 2 machines as controlled training targets for this assessment. The findings below relate to the versions and configurations present in those lab environments; they should not be interpreted as evidence about a live Apex Healthcare production network.
 
-### Legacy System 1: Kioptrix
+I reviewed the exposed services, matched observed versions and configurations to known weaknesses, considered the potential impact, and recorded practical remediation steps.
 
-#### Vulnerability 1
+## Findings — Kioptrix
 
-**Vulnerability Name:** Apache mod_ssl Remote Buffer Overflow  
-**Affected Service:** HTTP/HTTPS Apache Web Server (Port 80/443/TCP)  
-**Brief Description:** The system is running an outdated version of Apache with the mod_ssl module that contains a known buffer overflow vulnerability. If left unpatched, it could allow attackers to compromise the affected server  
-**Potential Attacker Goal:** to gain unauthorized control to access sensitive information, modify system configurations, or disrupt business operations
+### 1. Apache mod_ssl Remote Buffer Overflow
 
-#### Vulnerability 2
+- **Affected service:** Apache HTTP/HTTPS service (TCP ports 80 and 443).
+- **Observation:** The lab system used an outdated Apache/mod_ssl configuration associated with a known buffer-overflow weakness.
+- **Potential impact:** Depending on the vulnerable version and configuration, successful exploitation could compromise the affected service or host.
+- **Recommendation:** Upgrade the affected web-server components to supported versions, apply security updates, and remove obsolete modules.
 
-**Vulnerability Name:** Samba trans2open Remote Buffer Overflow  
-**Affected Service:** Samba SMB (Ports 139/445/TCP)  
-**Brief Description:** The Samba service is running a vulnerable version that allows remote attackers to execute arbitrary code, increasing the risk of unauthorized access and system compromise.  
-**Potential Attacker Goal:** Gain unauthorized access to the affected system, compromise sensitive organizational data, or obtain elevated privileges.
+### 2. Samba trans2open Remote Buffer Overflow
 
-#### Vulnerability 3
+- **Affected service:** Samba/SMB (TCP ports 139 and 445).
+- **Observation:** The lab system exposed an outdated Samba service associated with the trans2open vulnerability.
+- **Potential impact:** A vulnerable service could provide a route to remote code execution and system compromise.
+- **Recommendation:** Upgrade Samba, disable SMB services that are not required, and restrict access to file-sharing services.
 
-**Vulnerability Name:** OpenSSH Challenge-Response Authentication  
-**Affected Service:** SSH (Port 22/TCP)  
-**Brief Description:** Allows remote users to accurately enumerate valid system usernames based on server response times during authentication attempts and could be used to facilitate further attacks against the system.  
-**Potential Attacker Goal:** Harvest valid usernames to launch a highly targeted attack against organizational accounts.
+### 3. OpenSSH Challenge-Response Authentication Weakness
 
-## Legacy System 2: Metasploitable 2
+- **Affected service:** SSH (TCP port 22).
+- **Observation:** The legacy SSH configuration was associated with a username-enumeration weakness through authentication response behaviour.
+- **Potential impact:** An attacker could use discovered usernames to make subsequent account-targeting attempts more focused.
+- **Recommendation:** Upgrade OpenSSH, disable obsolete authentication methods, and enforce secure authentication settings.
 
-### Vulnerability 1
+## Findings — Metasploitable 2
 
-**Vulnerability Name:** VSFTPD v2.3.4 Backdoor Command Execution  
-**Affected Service:** FTP (Port 21/TCP)  
-**Brief Description:** The version of VSFTPD installed contains an intentional, hardcoded malicious backdoor that could allow unauthorized users to gain shell access by sending a specially crafted username  
-**Potential Attacker Goal:** to execute malicious commands, compromise sensitive organizational data, or disrupt normal system operations
+### 4. VSFTPD 2.3.4 Backdoor
 
-### Vulnerability 2
+- **Affected service:** FTP (TCP port 21).
+- **Observation:** The lab image contained the known backdoored VSFTPD 2.3.4 release.
+- **Potential impact:** The backdoor could provide unauthorised command execution and compromise of the affected host.
+- **Recommendation:** Remove the affected package, install software from a trusted and supported source, and disable FTP if it is not required.
 
-**Vulnerability Name:** MySQL Weak Credential Access  
-**Affected Service:** MySQL Database (Port 3306/TCP)  
-**Brief Description:** The database administrative account ("root") is configured with a weak or default password, making it vulnerable to unauthorized access.  
-**Potential Attacker Goal:** Gain direct access to the database tables to view, modify, or delete sensitive organizational data, including digital patient records
+### 5. Weak MySQL Credentials
 
-### Vulnerability 3
+- **Affected service:** MySQL (TCP port 3306).
+- **Observation:** The lab database used weak or default administrative credentials.
+- **Potential impact:** An unauthorised user could access database contents and potentially modify or delete records.
+- **Recommendation:** Set strong, unique credentials, remove default accounts where appropriate, restrict database network access, and apply least-privilege permissions.
 
-**Vulnerability Name:** Telnet Authentication Flaw  
-**Affected Service:** Telnet (Ports 23/TCP)  
-**Brief Description:** Plaintext, unencrypted remote management services are running actively. This increases the risk of unauthorized access if the credentials are intercepted  
-**Potential Attacker Goal:** Obtain valid user credentials to gain unauthorized access to systems, compromise sensitive organizational data, or perform unauthorized administrative activities.
+### 6. Insecure Telnet Service
+
+- **Affected service:** Telnet (TCP port 23).
+- **Observation:** The lab system exposed Telnet, which does not encrypt authentication data or session traffic.
+- **Potential impact:** Credentials and session information could be intercepted by an attacker with access to the relevant network traffic.
+- **Recommendation:** Disable Telnet and use SSH with secure configuration instead.
 
 ## Risk Assessment
 
-| Vulnerability Name | Likelihood | Impact | Risk Rating | Explanation |
+I rated the findings based on their potential likelihood and impact in the assessed lab context. These are qualitative ratings for this exercise, not formal ratings for a production environment.
+
+| Finding | Likelihood | Impact | Risk rating | Reason |
 |---|---|---|---|---|
-| Apache mod_ssl Remote Code Execution | High | High | High | High risk because the vulnerability could result in unauthorized access and complete system compromise. |
-| Samba trans2open Buffer Overflow | High | High | High | High risk due to the presence of an outdated, remotely exploitable vulnerability that could result in full system compromise |
-| OpenSSH Challenge-Response Authentication | Medium | Medium | Medium | Medium risk because attackers can use the information gathered to plan future attacks |
-| VSFTPD v2.3.4 Backdoor Command Execution | High | High | High | Risk is High because the vulnerability could allow attackers to gain shell access and compromise the affected system |
-| MySQL Weak Credential Access | High | High | High | High because the database uses weak or default credentials, making unauthorized access more likely. |
-| Telnet Authentication Flaw | Medium | High | High | High risk because attackers could intercept login credentials and gain unauthorized access to the system |
+| Apache mod_ssl buffer overflow | High | High | High | The outdated component is associated with a remotely exploitable weakness. |
+| Samba trans2open buffer overflow | High | High | High | The exposed legacy service is associated with a serious remote compromise risk. |
+| OpenSSH authentication weakness | Medium | Medium | Medium | Username enumeration could support further targeted account attacks. |
+| VSFTPD 2.3.4 backdoor | High | High | High | The affected lab release contains a known backdoor. |
+| Weak MySQL credentials | High | High | High | Weak administrative credentials could expose database contents. |
+| Insecure Telnet service | Medium | High | High | Unencrypted authentication traffic could expose credentials. |
 
-## Security Control Recommendations
+## Remediation Recommendations
 
-| Vulnerability Name | Recommended Control | How the Control Reduces Risk |
+| Area | Recommendation | Expected security benefit |
 |---|---|---|
-| Apache mod_ssl Remote Code Execution | implement a patch management process | Apache and the mod_ssl component should be updated regularly so that known security weaknesses are fixed as soon as patches become available. This reduces the risk of attackers exploiting the vulnerability to execute malicious code on the server. |
-| Samba trans2open Buffer Overflow | implement a patch management process | Keeping Samba updated removes known vulnerabilities, while disabling services that are not required reduces the attack surface and limits possible entry points for attackers. |
-| OpenSSH Challenge-Response Authentication | Use of multi-factor authentication and configure SSH securely | Weak authentication methods should be disabled, and stronger authentication controls should be enforced. This makes it much more difficult for unauthorized users to gain access to the system. |
-| VSFTPD v2.3.4 Backdoor Command Execution | the vulnerable version of VSFTPD should be removed and replaced with a trusted, updated version | Security updates should also be applied regularly. This control eliminates the backdoor and prevents attackers from executing unauthorized commands on the server. |
-| MySQL Weak Credential Access | enforcing a strong password policy and applying the principle of least privilege | Users should create strong, unique passwords, and database accounts should only have the permissions necessary for their roles. This reduces the risk of unauthorized access to sensitive database information. |
-| Telnet Authentication Flaw | Telnet should be disabled and replaced with SSH. | Unlike Telnet, SSH encrypts usernames, passwords, and other transmitted data, making it much harder for attackers to intercept sensitive information during communication. |
+| Patch management | I recommend updating Apache, mod_ssl, Samba, OpenSSH, and other outdated components. | Reduces exposure to known vulnerabilities in unsupported software. |
+| Service hardening | I recommend disabling services and modules that are not required. | Reduces the system's attack surface. |
+| Authentication | I recommend strong unique passwords, secure authentication methods, and least-privilege access. | Makes unauthorised account and database access more difficult. |
+| Secure administration | I recommend replacing Telnet with SSH and restricting administrative access to trusted networks. | Protects management traffic and reduces exposure. |
+| Vulnerability management | I recommend repeating assessments after remediation and tracking outstanding findings. | Helps confirm that weaknesses have been addressed and identifies regressions. |
 
-## GRC Policy Recommendations
+## Security Management Recommendations
 
-1. **Patch Management Policy:** This policy ensures that Apex Healthcare Solutions software, operating systems, and applications are updated regularly. During the assessment, outdated software was identified as the cause of several vulnerabilities on the Kioptrix and Metasploitable 2 systems making regular patching necessary to reduce the risk of exploitation or service disruption by mitigating vulnerabilities such as Apache mod_ssl Remote Code Execution, Samba trans2open Buffer Overflow, and VSFTPD v2.3.4 Backdoor Command Execution.
+Based on the issues I identified, I recommend that an organisation operating legacy systems maintain clear procedures for:
 
-2. **Access Control Policy:** This policy ensures that only authorized users can access the organization's systems and sensitive information. The assessment identified weaknesses that could allow an attacker access to the Kioptrix and Metasploitable 2 systems, making it important to control and monitor user access. It helps mitigate vulnerabilities such as MySQL Weak Credential Access, OpenSSH Challenge-Response Authentication, and Telnet Authentication Flaw.
-
-3. **Password and Authentication Policy:** This policy ensures that Apex Healthcare Solutions uses strong passwords and secure authentication methods to protect the organization's systems and data from attackers. The assessment identified weak authentication methods on the two legacy systems, making them more vulnerable. This policy helps mitigate vulnerabilities such as MySQL Weak Credential Access, OpenSSH Challenge-Response Authentication, and Telnet Authentication Flaw.
-
-4. **Vulnerability Management Policy:** This policy ensures that Apex Healthcare Solutions regularly identifies, assesses, and fixes security vulnerabilities before they can be exploited. The assessment found multiple vulnerabilities across the two legacy systems, showing the need for regular vulnerability assessments and timely remediation. It helps mitigate vulnerabilities such as Apache mod_ssl Remote Code Execution, Samba trans2open Buffer Overflow, OpenSSH Challenge-Response Authentication, VSFTPD v2.3.4 Backdoor Command Execution, MySQL Weak Credential Access, and Telnet Authentication Flaw.
+1. **Patch management:** Track software versions, prioritise security updates, and replace unsupported components.
+2. **Access control:** Limit access to authorised users and assign only the permissions required for each role.
+3. **Password and authentication management:** Require strong, unique credentials and secure authentication methods.
+4. **Vulnerability management:** Perform regular assessments, document findings, assign remediation owners, and verify fixes.
 
 ## Conclusion
 
-The vulnerability assessment showed that the two legacy systems, Kioptrix and Metasploitable 2, contain several security vulnerabilities that could expose Apex Healthcare Solutions to unauthorized access, data breaches, service disruption, and compliance issues if they are not addressed. An urgent implementation of the security controls and recommended GRC policies will help Apex Healthcare Solutions reduce the risks associated with the identified vulnerabilities, protect sensitive healthcare information, and improve the overall security posture of its legacy systems and reduce the likelihood of similar issues occurring in the future.
+Through this capstone, I assessed two legacy training systems and documented six security weaknesses involving outdated services, insecure protocols, and weak authentication. I also considered how these issues could affect confidentiality, integrity, and availability if similar weaknesses existed in a real environment.
+
+The main lesson I took from this assessment is that identifying a vulnerability is only part of the work. I also need to explain its potential impact, support the finding with evidence, recommend a practical fix, and verify the result after remediation.
+
+All testing described in this report was conducted within the controlled training environments used for the capstone.
