@@ -1,17 +1,18 @@
-# Projects
+# My Cybersecurity Projects
 
-This section contains substantial cybersecurity projects, security assessments, technical investigations, and independent practical work.
+I use this section to organise substantial cybersecurity projects, security assessments, technical investigations, and independent practical work.
 
 ## Current projects
 
 ### Apex Healthcare — Legacy Systems Security Assessment
-A practical capstone assessment focused on identifying weaknesses in legacy systems, evaluating their security impact, and documenting remediation recommendations.
 
-[View project](./apex-healthcare/)
+I completed this capstone assessment using the Kioptrix and Metasploitable 2 training environments. I documented the vulnerabilities identified, their potential security impact, and remediation recommendations.
 
-## Adding a project
+[View my project](./apex-healthcare/README.md)
 
-Give each substantial project its own descriptive folder and README. Where relevant, include:
+## How I organise project documentation
+
+For each substantial project, I aim to include:
 
 1. Overview and objectives
 2. Authorised scope and lab environment
@@ -22,4 +23,4 @@ Give each substantial project its own descriptive folder and README. Where relev
 7. Remediation recommendations
 8. Lessons learned
 
-Only include material you are permitted to publish. Remove credentials, tokens, private data, and sensitive target information.
+I only include material I am permitted to publish. I remove credentials, tokens, private data, and sensitive target information before sharing a project.
