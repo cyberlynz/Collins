@@ -1,12 +1,15 @@
 # TryHackMe Write-ups
 
-This section contains personal notes and permitted documentation from TryHackMe rooms and learning paths.
+This section contains my personal notes, practical observations, and permitted documentation from TryHackMe rooms and learning paths.
 
-## Room write-ups
+## Featured room write-ups
 
-- [Overheard at Breakfast — OSINT](overheard-at-breakfast/README.md): conversation clue analysis, email hashing, Gravatar profile discovery, and Base64 decoding.
+| Room / Exercise | Focus | Documentation |
+|---|---|---|
+| **Log Analysis with SIEM** | SIEM fundamentals, Splunk, Windows and Linux log sources, and investigation exercises | [Open write-up](./Log-Analysis-with-SIEM/README.md) |
+| **Overheard at Breakfast** | OSINT, conversation clue analysis, email hashing, Gravatar discovery, and Base64 decoding | [Open write-up](./overheard-at-breakfast/README.md) |
 
-## Suggested categories
+## Learning areas
 
 - Pre Security
 - Cyber Security 101
@@ -18,6 +21,6 @@ This section contains personal notes and permitted documentation from TryHackMe 
 
 ## Write-up standard
 
-For each room or exercise, document the learning objectives, concepts, tools, methodology, observations, evidence you are allowed to share, and lessons learned.
+For each room or exercise, I aim to document the learning objectives, concepts, tools, methodology, observations, permitted evidence, and lessons learned.
 
-Respect TryHackMe's room rules and content restrictions. Do not publish flags, answers, walkthroughs, or other protected material where platform rules prohibit sharing. Keep notes focused on your own learning and explain concepts in your own words.
+I keep the focus on my own learning and explain technical concepts in my own words. I do not publish flags, direct answers, walkthroughs, or other protected material where TryHackMe's room rules prohibit sharing.
