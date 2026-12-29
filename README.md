@@ -23,7 +23,12 @@ The write-ups explain the steps I took, what I learned and, for assessments, how
 - [Apex Healthcare: Legacy Systems](./Projects/apex-healthcare/README.md)
   - Kioptrix and Metasploitable 2, six findings with risk ratings
 - [Mediroza General Hospital](https://github.com/cyberlynz/NETWORKWALKS/tree/main/WEEK%204)
-  - Black-box web test of a fictional hospital, patient portal access without valid credentials
+  - Black-box web test of a fictional hospital, including patient portal authentication weaknesses
+
+### Penetration testing labs
+
+- [Basic Pentesting — TryHackMe](https://github.com/cyberlynz/TECHBIZ/tree/main/WK%206/Task%203)
+  - My practical penetration testing work on the Basic Pentesting room
 
 ### TryHackMe challenges
 
