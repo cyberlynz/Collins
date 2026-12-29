@@ -18,15 +18,12 @@ The write-ups explain the steps I took, what I learned and, for assessments, how
 
 ## Index
 
-### Security assessments
+### Security assessments & penetration testing
 
 - [Apex Healthcare: Legacy Systems](./Projects/apex-healthcare/README.md)
   - Kioptrix and Metasploitable 2, six findings with risk ratings
 - [Mediroza General Hospital](./Projects/mediroza/README.md)
   - Black-box web test of a fictional hospital, including patient portal authentication weaknesses
-
-### Penetration testing labs
-
 - [Basic Pentesting — TryHackMe](./Projects/basic-pentesting/README.md)
   - My practical penetration testing work on the Basic Pentesting room
 
