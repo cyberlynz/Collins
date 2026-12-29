@@ -1,8 +1,11 @@
 # SQ1: The Unwinnable Game
 
 **Room:** [SQ1: The Unwinnable Game](https://tryhackme.com/room/sq1-the-unwinnable-game-se4d)
+
 **Difficulty:** Easy
+
 **Category:** Boot2Root
+
 **Date:** December 2026
 
 ![Room completed: 100%](screenshots/00-room-completed.png)
