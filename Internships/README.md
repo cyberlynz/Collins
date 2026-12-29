@@ -4,14 +4,12 @@ This section covers my cybersecurity internships with TechBiz Academy and Networ
 
 ## TechBiz Academy
 
-I completed the six-week TechBiz Academy Ethical Hacking Internship and documented the practical tasks, learning notes, reports, screenshots, and capstone work in a dedicated repository.
+[Open the TechBiz Academy internship folder](./TechBiz-Academy/README.md)
 
-[Open my TechBiz Academy internship portfolio](https://github.com/cyberlynz/TECHBIZ)
+I completed the six-week Ethical Hacking Internship. My practical tasks, reports, screenshots, and capstone work are documented in the [TECHBIZ repository](https://github.com/cyberlynz/TECHBIZ).
 
 ## NetworkWalks
 
-I keep my NetworkWalks internship work in the dedicated [NETWORKWALKS repository](https://github.com/cyberlynz/NETWORKWALKS).
+[Open the NetworkWalks internship folder](./NetworkWalks/README.md)
 
-That repository contains my weekly practical exercises, technical write-ups, supporting evidence, and reports.
-
-[Open my NetworkWalks internship portfolio](https://github.com/cyberlynz/NETWORKWALKS)
+My NetworkWalks internship work includes weekly practical exercises, technical write-ups, supporting evidence, and reports in the [NETWORKWALKS repository](https://github.com/cyberlynz/NETWORKWALKS).
