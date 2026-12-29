@@ -1,20 +1,8 @@
 # My Cybersecurity Internships
 
-I use this section to organise the practical assignments, reports, technical exercises, and learning outcomes from my completed cybersecurity internship programmes.
+This section covers my cybersecurity internships with TechBiz Academy and NetworkWalks. It is where I put classroom ideas into practice, from reconnaissance and scanning to penetration testing and reporting. Follow the links below to see the work from each programme.
 
 ## Programmes
 
-- **NetworkWalks** — I documented weekly internship tasks, practical exercises, and reports.
-- **TechBiz Academy** — I documented six weeks of ethical hacking tasks, notes, reports, and permitted evidence.
-
-## Folder structure
-
-```text
-Internships/
-├── NetworkWalks/
-│   └── README.md
-└── TechBiz-Academy/
-    └── README.md
-```
-
-For each task, I aim to record the objective, authorised scope, environment, steps performed, tools, evidence, results, and lessons learned. I do not publish confidential employer or client information, or material I do not have permission to share.
+- [TechBiz Academy — Ethical Hacking](https://github.com/cyberlynz/TECHBIZ)
+- [NetworkWalks — Cybersecurity and Ethical Hacking](https://github.com/cyberlynz/NETWORKWALKS)
