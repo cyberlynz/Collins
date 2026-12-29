@@ -4,6 +4,18 @@ I use this section to organise substantial cybersecurity projects, security asse
 
 ## Current projects
 
+### Mediroza General Hospital — Penetration Testing Assessment
+
+I completed this black-box assessment in the NetworkWalks training environment. I documented web reconnaissance, patient portal access-control testing, PDF password recovery, exposed database backup discovery, and remediation recommendations.
+
+[View my project](./mediroza/README.md)
+
+### Basic Pentesting — TryHackMe
+
+I completed this penetration-testing capstone during my TechBiz Academy internship, documenting reconnaissance, web and SMB enumeration, credential testing, and account-access findings.
+
+[View my project](./basic-pentesting/README.md)
+
 ### Apex Healthcare — Legacy Systems Security Assessment
 
 I completed this capstone assessment using the Kioptrix and Metasploitable 2 training environments. I documented the vulnerabilities identified, their potential security impact, and remediation recommendations.
