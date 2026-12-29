@@ -41,10 +41,9 @@ The write-ups explain the steps I took, what I learned and, for assessments, how
 
 ### Internships
 
-- [TechBiz Academy: Ethical Hacking](https://github.com/cyberlynz/TECHBIZ)
-  - Six weeks of tasks, reports and capstone work
-- [NetworkWalks: Cybersecurity and Ethical Hacking](https://github.com/cyberlynz/NETWORKWALKS)
-  - Weekly exercises, write-ups and evidence
+- [TechBiz Academy: Ethical Hacking](./Internships/TechBiz-Academy.md)
+- [NetworkWalks: Cybersecurity and Ethical Hacking](./Internships/NetworkWalks.md)
+- [View internship section](./Internships/README.md)
 
 ---
 
