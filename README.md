@@ -1,6 +1,6 @@
 <div align="center">
 
-# Collins Okike
+# cyberlynz
 
 **Aspiring Penetration Tester · Web Application Security**
 
@@ -10,7 +10,9 @@
 
 </div>
 
-I test lab systems, show how weaknesses can be exploited, and explain how to fix them. Everything here links to the write-up behind it.
+This is my cybersecurity portfolio, a record of what I have practised and how I approached it. You will find security assessments, TryHackMe write-ups and links to my internship work. My main interest is offensive security, but I also keep up defensive skills such as log analysis.
+
+The write-ups explain the steps I took, what I learned and, for assessments, how the weaknesses can be fixed.
 
 ---
 
