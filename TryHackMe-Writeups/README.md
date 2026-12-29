@@ -7,6 +7,7 @@ This section contains my personal notes, practical observations, and permitted d
 | Room / Exercise | Focus | Documentation |
 |---|---|---|
 | **Log Analysis with SIEM** | SIEM fundamentals, Splunk, Windows and Linux log sources, and investigation exercises | [Open write-up](./Log-Analysis-with-SIEM/README.md) |
+| **SQ1: The Unwinnable Game** | Client-side trust flaw, command injection, reverse shell, password generation, and privilege escalation | [Open write-up](./SQ1-The-Unwinnable-Game/README.md) |
 | **Overheard at Breakfast** | OSINT, conversation clue analysis, email hashing, Gravatar discovery, and Base64 decoding | [Open write-up](./overheard-at-breakfast/README.md) |
 
 ## Learning areas
