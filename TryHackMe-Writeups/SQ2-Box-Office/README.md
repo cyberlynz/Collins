@@ -24,7 +24,7 @@ file game
 
 The `file` command said it was now an ELF program. So my "video" was a Linux program all along.
 
-![Repairing the header](screenshots/01-header-repair.png)
+![Repairing the header](images/01-header-repair.png)
 
 ## Step 2: Running it
 
@@ -35,7 +35,7 @@ chmod +x game
 
 I was expecting something hackery, and got a game. I had to push crates A, B, C and D onto letter tiles, in order from left to right.
 
-![Puzzle start](screenshots/02-puzzle-start.png)
+![Puzzle start](images/02-puzzle-start.png)
 
 ## Step 3: Me vs. the crates
 
@@ -43,9 +43,9 @@ This part took me hours. You can only push, never pull, so one wrong move can ru
 
 The final letters gave the flag: `BCA-BG???` (the rest is yours to figure out 😉)
 
-![Puzzle solved](screenshots/04-solved.png)
+![Puzzle solved](images/04-solved.png)
 
-![Room completed](screenshots/05-room-complete.png)
+![Room completed](images/05-room-complete.png)
 
 ## What I learned
 
