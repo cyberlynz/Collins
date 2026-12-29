@@ -41,9 +41,7 @@ The write-ups explain the steps I took, what I learned and, for assessments, how
 
 ### Internships
 
-- [TechBiz Academy: Ethical Hacking](./Internships/TechBiz-Academy.md)
-- [NetworkWalks: Cybersecurity and Ethical Hacking](./Internships/NetworkWalks.md)
-- [View internship section](./Internships/README.md)
+- [Cybersecurity Internships — TechBiz Academy & NetworkWalks](./Internships/README.md)
 
 ---
 
