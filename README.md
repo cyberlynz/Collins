@@ -29,8 +29,6 @@ The write-ups explain the steps I took, what I learned and, for assessments, how
 
 ### TryHackMe challenges
 
-- Web exploitation and privilege escalation
-  - [SQ1: The Unwinnable Game](./TryHackMe-Writeups/SQ1-The-Unwinnable-Game/README.md)
 - OSINT
   - [Overheard at Breakfast](./TryHackMe-Writeups/overheard-at-breakfast/README.md)
 
@@ -43,6 +41,7 @@ The write-ups explain the steps I took, what I learned and, for assessments, how
 
 - [Advent of Cyber 2026](./TryHackMe-Writeups/Advent-of-Cyber-2026/README.md)
   - Completed 24 daily challenges and 10 side quests; Certificate of Completion issued 1 January 2027
+  - Side-quest write-ups: SQ1 — The Unwinnable Game and SQ2 — Box Office
 
 ### Internships
 
