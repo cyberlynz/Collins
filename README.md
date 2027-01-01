@@ -39,6 +39,11 @@ The write-ups explain the steps I took, what I learned and, for assessments, how
 - Defensive security
   - [Log Analysis with SIEM](./TryHackMe-Writeups/Log-Analysis-with-SIEM/README.md)
 
+### TryHackMe events
+
+- [Advent of Cyber 2026](./TryHackMe-Writeups/Advent-of-Cyber-2026/README.md)
+  - Completed 24 daily challenges and 10 side quests; Certificate of Completion issued 1 January 2027
+
 ### Internships
 
 - [Cybersecurity Internships — TechBiz Academy & NetworkWalks](./Internships/README.md)
