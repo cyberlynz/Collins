@@ -10,6 +10,10 @@ This section contains my personal notes, practical observations, and permitted d
 | **SQ1: The Unwinnable Game** | Client-side trust flaw, command injection, reverse shell, password generation, and privilege escalation | [Open write-up](./SQ1-The-Unwinnable-Game/README.md) |
 | **Overheard at Breakfast** | OSINT, conversation clue analysis, email hashing, Gravatar discovery, and Base64 decoding | [Open write-up](./overheard-at-breakfast/README.md) |
 
+## Completed events
+
+- [Advent of Cyber 2026](./Advent-of-Cyber-2026/README.md) — I completed the 24 daily challenges and 10 side quests and received a Certificate of Completion on 1 January 2027.
+
 ## Learning areas
 
 - Pre Security
